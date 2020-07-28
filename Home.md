@@ -2,4 +2,4 @@
 
 This wiki explains some of the features of the module as well as providing some basic FAQ/Support.
 
-# (Gadgets)[gadgets]
+# [Gadgets](gadgets)
