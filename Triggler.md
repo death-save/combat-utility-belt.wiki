@@ -6,6 +6,8 @@ A prime example would be when a token drops below 50% hp, add an `Injured` condi
 # Details
 ![main-window](https://user-images.githubusercontent.com/42503461/88620161-2a12eb00-d052-11ea-9c0c-f579309da229.png)
 
+Triggler is accessible via a button in the Settings tab of the Foundry sidebar.
+
 The main window provides a series of dropdown selectors associated to the hierarchy of the Actor data. 
 
 ## Category

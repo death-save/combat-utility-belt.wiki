@@ -2,7 +2,7 @@
 # [Concentrator](concentrator)
 # [CUBputer](cubputer)
 # [Enhanced Conditions](enhanced-conditions)
-# [Hide NPC Names](hide-names)
+# [Hide Names](hide-names)
 # [Pan/Select](pan-select)
 # [Reroll Initiative](reroll-initiative)
 # [Temporary Combatants](temporary-combatants)
